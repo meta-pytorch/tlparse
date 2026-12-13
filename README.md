@@ -18,6 +18,14 @@ You can also specify a log filename:
 tlparse /tmp/my_traced_log_dir/dedicated_log_torch_trace_ro2i1hvn.log -o tl_out/
 ```
 
+## Returning to the report index
+
+When you open an artifact from the report, use your browser's Back command.
+If you received a direct link to an artifact, open the enclosing report's
+`index.html`. For example, given `tl_out/-_0_1_0/recompile_reasons_4.json`,
+open `tl_out/index.html`. In a distributed report, keep the enclosing rank
+directory when locating that rank's index.
+
 ## Adding custom parsers
 You can extend tlparse with custom parsers which take existing structured log data and output any file. To do so, first implement StructuredLogParser with your own trait:
 
